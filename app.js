@@ -11,13 +11,13 @@ const GRID_HEIGHT = CANVAS_HEIGHT / PIXEL_SIZE;
 // TODO: REPLACE THIS WITH YOUR FIREBASE CONFIG
 // Get this from Firebase Console → Project Settings → Your Apps → Firebase SDK snippet
 const firebaseConfig = {
-    apiKey: "AIzaSyB84iXj47vSjJ2G6iDMYPf0Ew0vbb3wxxQ",
-    authDomain: "ocean-canvas.firebaseapp.com",
-    databaseURL: "https://ocean-canvas-default-rtdb.firebaseio.com",
-    projectId: "ocean-canvas",
-    storageBucket: "ocean-canvas.firebasestorage.app",
-    messagingSenderId: "223695928427",
-    appId: "1:223695928427:web:671c732c8c20e8144bc52e"
+    apiKey: "AIzaSyCsHwK-1OVnOzS83JgkyorUKBUsvgzJgZI",
+  authDomain: "collab-game-demo.firebaseapp.com",
+  databaseURL: "https://collab-game-demo-default-rtdb.firebaseio.com",
+  projectId: "collab-game-demo",
+  storageBucket: "collab-game-demo.firebasestorage.app",
+  messagingSenderId: "27439882277",
+  appId: "1:27439882277:web:cbe946b8be58c5d4da9fcc"
 };
 
 // Global variables
